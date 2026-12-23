@@ -2,12 +2,18 @@
 title: Wiki作業ログ
 tags: [dd2030, log]
 created: 2026-04-18
-updated: 2026-11-03
+updated: 2026-12-24
 ---
 
 # Wiki 作業ログ
 
 取り込み・更新・メンテナンスの記録。
+
+## [2026-12-24] lint | 点検で見つけた 5 件の直し
+
+- 内訳: 古くなった記述 4、頁どうしの食い違い 1
+- 触った頁: oss-weekly-reporter、weekly-general-meeting、quarterly-summary、ai-slack-access-patterns、archive-pipeline-design
+- 12-24 の夜に Claude が読み、別の担当が 1 件ずつ根拠の頁を開いて確かめた分だけを当てた（西尾の go の後）
 
 ## [2026-11-03] lint | 査読指摘の反映（二周目）
 - [[Slackログアーカイブ]]: 「復旧の実施（2026-08-22）」の PR #10 を「マージ後に有効」のままにしていたので、PR の作成が 8/22（JST）、merge が 8/24 と書き足した（`gh pr view 10 -R digitaldemocracy2030/slack-logs` の mergedAt 2026-08-24T13:24Z）。[[OSS Weekly Reporter]]・`archive_index.md` の 8/24 とそろう

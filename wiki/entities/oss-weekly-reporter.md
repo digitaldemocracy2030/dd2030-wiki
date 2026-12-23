@@ -16,7 +16,7 @@ sources:
   - https://github.com/digitaldemocracy2030/slack-logs/pull/10
   - nishio/oss_weekly_reporter の GitHub Actions 実行履歴（2026-10-22 確認）
 created: 2026-05-11
-updated: 2026-10-22
+updated: 2026-12-24
 ---
 
 # OSS Weekly Reporter
@@ -52,6 +52,8 @@ dd2030 wiki の初年度まとめ作成時には、これが**[[初年度まと�
 2026-06-30 に確認した `slack-logs` の mirror は、58チャンネル・506メッセージ・14日 window（`2026-06-16T04:12:50Z` 〜 `2026-06-30T04:12:50Z`）で同期されている。したがって、今後の Slack 起点の調査ではまず `slack-logs` を読む。
 
 ただし同日時点の `slack-logs/raw` は、2025-01〜2026-02の月次ファイルが各チャンネル1行のメタデータのみで本文0件、2026-03以降は本文ありだった。したがって、初年度の古いSlack本文を確認する時は、`oss_weekly_reporter` の週次raw/markdownが引き続き補助根拠として必要になる。
+
+**この節のその後**: `mirror/` の window は 2026-08-21 に 14日から75日へ広がった。`raw/` の過去月の本文は 2026-08-24 と 2026-10-23 の埋め戻しで入ったので、Slack 本文を読むために本ツールのデータへ戻る必要は無くなった（→ [[Slackログアーカイブ]]）。
 
 ## website history 更新の現状（2026-06-30）
 

@@ -7,7 +7,7 @@ sources:
   - raw/broad-listening-book/09_02_サイボウズ.md
   - digitaldemocracy2030/slack-logs/mirror/slack/C0BACQUGQ5R.jsonl.gz
 created: 2026-04-18
-updated: 2026-10-30
+updated: 2026-12-24
 ---
 
 # 時系列まとめ
@@ -104,7 +104,8 @@ dd2030プロジェクトの1年間の活動を四半期ごとにまとめたも�
 - **3/19**: [[events/2026-03-19-stop-fraud-ads-press-conference|ストップ詐欺広告 記者会見]]（永田町都道府県会館、15社参加）→ TBS・読売新聞・日テレ等が報道
 - **3月**: [[ブロードリスニング本]]が校正段階に（30万文字超）
 - **4月**: [[AIディープサーベイ]]ツールリリース
-- **4/18**: [[events/2026-04-18-coreloop-workshop|コアループ ワークショップ]]。6月熟議に向けたオンライン詐欺広告対策ワークショップを案内・準備
+- **4/18**: [[events/2026-04-18-coreloop-workshop|コアループ ワークショップ]]。6月熟議に向けたオンライン詐欺広告対策ワークショップを案内・準備し、実施（第1回）
+- **4/25・5/16**: [[コアループ]]のワークショップ第2回・第3回を実施。5/16 は政策ワークショップ
 - **6/21**: [[events/2026-06-21-coreloop-online-deliberation|コアループ オンライン熟議（2026-06-21）]]を `slack-logs` mirror で確認（Stanford Deliberate platform を使用）。6/30提言完了は未確認
 
 ## 2026年後半（7月〜）— 公開サミットと、各プロジェクトの戦略見直し
