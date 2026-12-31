@@ -4,7 +4,7 @@ aliases: [project-coreloop.txt, コアループ 議事録, Project Coreloop 企�
 tags: [dd2030, source, minutes, coreloop]
 sources: [raw/minutes/project-coreloop.txt]
 created: 2026-06-30
-updated: 2026-10-30
+updated: 2026-12-31
 ---
 
 # Project Coreloop 議事録
@@ -66,6 +66,6 @@ updated: 2026-10-30
 - [[論点地図]] — ブロードリスニング結果を熟議テーマ・問い設計へ渡す成果物
 - [[正統性の空白]] — 急浮上した政策課題を市民熟議へ接続する背景
 - [[ミニ・パブリックス]] — コアループで検討された代表性ある市民熟議体
-- [[討論型世論調査]] — コアループでDPとして検討された熟議前後の測定手法
+- [[討論型世論調査]] — 6月21日の市民熟議で使われた熟議前後の測定手法
 - [[ボイス効果]] — 声への応答性の設計論
 - [[sources/weekly-general-meeting|週次全体定例 議事録]] — 全体定例側の進捗共有

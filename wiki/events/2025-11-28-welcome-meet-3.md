@@ -7,7 +7,7 @@ sources:
   - raw/minutes/weekly-general-meeting.txt
   - oss_weekly_reporter/data/2025-10-22_to_2025-10-29/raw/slack/0_全体お知らせ.json
 created: 2026-06-30
-updated: 2026-06-30
+updated: 2026-12-31
 ---
 
 # ウェルカムミート#3（2025-11-28）
@@ -40,7 +40,7 @@ updated: 2026-06-30
 
 ## アーカイブ上の注意
 
-このイベントの告知本文は、2026年6月30日に確認した `digitaldemocracy2030/slack-logs` の2025年10月月次canonicalには含まれていなかった。同月ファイルは各チャンネルのメタデータのみで、本文は `oss_weekly_reporter/data/2025-10-22_to_2025-10-29/raw/slack/0_全体お知らせ.json` に残っている。
+このイベントの告知本文は、2026年6月30日に確認した `digitaldemocracy2030/slack-logs` の2025年10月月次canonicalには含まれていなかった。当時の同月ファイルは各チャンネルのメタデータのみで、本文は `oss_weekly_reporter/data/2025-10-22_to_2025-10-29/raw/slack/0_全体お知らせ.json` で確認した。2025-04〜2026-02 の本文は 2026-08-24 に canonical へ埋め戻された（→ [[Slackログアーカイブ]]）。
 
 したがって、このページでは `raw/history/week33_20251029/slack.md` と `oss_weekly_reporter` の週次rawログを組み合わせて、告知日・告知内容・イベント予定日時を確認している。イベント後の参加人数や当日議論の詳細は確認していないため、成果や実施後の議論は断定しない。
 

@@ -8,7 +8,7 @@ sources:
   - digitaldemocracy2030/slack-logs/mirror/slack/C09J7A6HKRA.jsonl.gz
   - digitaldemocracy2030/slack-logs/mirror/slack/C08F7JZPD63.jsonl.gz
 created: 2026-04-18
-updated: 2026-11-03
+updated: 2026-12-31
 ---
 
 # ブロードリスニング本
@@ -79,7 +79,7 @@ dd2030コミュニティから生まれた書籍プロジェクト。[[ブロー
 | 10章 | [[sources/broad-listening-book-business-ecosystem|ビジネスになったブロードリスニング]] | 複数 |
 | — 10-0 | [[sources/broad-listening-book-kouchou-ai-development|DD2030による広聴AI開発]] | — |
 | — 10-2 | Code for Japan | Code for Japan（2026年4月20日に原稿到着） |
-| — 10-3 | [[多元現実]]（[[倍速会議]]） | bluemo |
+| — 10-3 | [[多元現実]]（[[倍速会議]]） | 高木俊輔 |
 | 11章 | [[sources/broad-listening-book-overseas|海外のブロードリスニング]] | 複数 |
 | — 11-1 | 台湾 | nishio |
 | — 11-2 | Polisの誕生 | — |

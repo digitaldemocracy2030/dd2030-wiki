@@ -7,7 +7,7 @@ sources:
   - raw/slack/2026-06-04_oss-weekly-reporter-handoff.md
   - digitaldemocracy2030/slack-logs/raw/slack/
 created: 2026-06-09
-updated: 2026-12-24
+updated: 2026-12-31
 ---
 
 # アーカイブパイプライン設計 — Slack/Scrapbox ログを GitHub に溜めるときの選択
@@ -359,7 +359,7 @@ dd2030 で考えると:
 - [x] ~~現状クエリ用 mirror 層~~ → 2026-06-09 実装済み、2026-06-30 時点でも同期継続を確認
 - [x] ~~**public か private か**~~ → **2026-06-10 確定**: public + デュアルライセンス（データ CC BY 4.0 / コード MIT）
 - [ ] dd2030 Slack bot が **internal customer-built** として登録されているかの確認（rate limit の前提）
-- [ ] **過去ログの移送**: nishio 個人 repo の `data` ブランチ 67週分（117MB）の CC-BY 再公開経路。slack-logs が動き始めてから別作業。
+- [ ] **過去ログの移送**: nishio 個人 repo の `data` ブランチ 67週分（117MB）の CC-BY 再公開経路。このうち Slack 本文は 2026-08-24 と 2026-10-23 に slack-logs の `raw/` へ埋め戻し済み。残るのは週次AI要約と GitHub Issues/PR の分。
 - [ ] 週次AIレポート生成・website history 更新を `slack-logs` ベースに寄せるかどうかの判断。2026-06-30時点で website PR #211 と Issue #170/#173/#177 はOPENのまま
 
 ## 関連ページ

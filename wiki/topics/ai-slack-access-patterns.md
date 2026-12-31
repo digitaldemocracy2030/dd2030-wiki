@@ -8,7 +8,7 @@ sources:
   - digitaldemocracy2030/slack-logs/raw/slack/
   - oss_weekly_reporter/data/
 created: 2026-06-09
-updated: 2026-12-24
+updated: 2026-12-31
 ---
 
 # AI から Slack ログを参照するパターン
@@ -19,11 +19,11 @@ updated: 2026-12-24
 
 `digitaldemocracy2030/slack-logs` は、月次保全用の `raw/` と直近参照用の `mirror/` の二層構成になった。したがって、現在は **歴史的問い合わせも現状クエリも、まず `slack-logs` を見る**のが基本。ただし、2026年6月30日時点で確認した `raw/` は、2025-01〜2026-02の月次ファイルがチャンネルメタデータのみで本文0件だった。2026-03以降は本文が入っているため、古い期間の本文確認では `oss_weekly_reporter` の週次raw/markdownを補助根拠として併用する。
 
-**その後の埋め戻し**: 2025-04〜2026-02 の本文は 2026-08-24 に、残っていた 2025-03 などは 2026-10-23 に `raw/` へ埋め戻された。過去月の本文も `raw/` で読めるので、この頁の「本文がない期間は `oss_weekly_reporter` を併用」は埋め戻し前の案内（→ [[Slackログアーカイブ]]）。
+**その後の埋め戻し**: 2025-04〜2026-02 の本文は 2026-08-24 に、残っていた 2025-03 などは 2026-10-23 に `raw/` へ埋め戻された。過去月の本文も `raw/` で読めるので、上の段落の「`oss_weekly_reporter` を併用」は埋め戻し前の案内（→ [[Slackログアーカイブ]]）。
 
 | 用途 | まず読む場所 | 補足 |
 |---|---|---|
-| 歴史的問い合わせ | `raw/slack/<channel_id>/<YYYY-MM>.jsonl.gz` | 月次 canonical。まず本文件数を確認し、2025-01〜2026-02のように本文0件なら `oss_weekly_reporter` を併用 |
+| 歴史的問い合わせ | `raw/slack/<channel_id>/<YYYY-MM>.jsonl.gz` | 月次 canonical。2025-03 以降の本文が入っている（2026-10-23 の埋め戻し後） |
 | 現状クエリ | `mirror/slack/<channel_id>.jsonl.gz` | 直近75日程度を6時間ごとに上書き更新 |
 | 週次の要約・GitHub横断 | `nishio/oss_weekly_reporter` data ブランチ | `ai_reports/` と GitHub Issues/PR の補助アーカイブ。2026-10-22 に更新停止、2026-10-21 週までの過去分のみ |
 
@@ -58,7 +58,7 @@ updated: 2026-12-24
 - 同じ話題が複数 ch でどう変遷したか
 - 過去の意思決定の根拠を辿る（「なぜ X を採用した？」）
 
-→ wiki ingest と同じ流れ。`slack-logs` を `gh api repos/.../contents/raw/slack/<ch>/<YYYY-MM>.jsonl.gz` で取って `zcat | jq` する。ただし、月次ファイルがメタデータだけの期間では、`oss_weekly_reporter/data/<week>/raw/slack/` または `markdown/slack/` で本文を確認する。
+→ wiki ingest と同じ流れ。`slack-logs` を `gh api repos/.../contents/raw/slack/<ch>/<YYYY-MM>.jsonl.gz` で取って `zcat | jq` する。埋め戻し（2026-08-24、2026-10-23）の前は、本文がない期間を `oss_weekly_reporter` の週次データで補っていた。
 
 ### タイプ B — mirror/ で読む
 
@@ -76,7 +76,7 @@ updated: 2026-12-24
 
 ### 案1. 既存の併用を明文化する（当面ゼロコスト）
 
-- タイプ A → slack-logs。月次canonicalに本文がない古い期間は `oss_weekly_reporter` も併用
+- タイプ A → slack-logs。月次canonicalに本文がない古い期間は `oss_weekly_reporter` も併用（埋め戻し後の今は併用不要）
 - タイプ B → [`nishio/oss_weekly_reporter`](https://github.com/nishio/oss_weekly_reporter) の data ブランチ（毎週水曜更新、最大遅延1週間、`ai_reports/slack.md` で要約済み）。※2026-10-22 に更新を停止したため、今は 2026-10-21 週までの過去分のみ
 
 **メリット**: 何もしなくて済む。[`archive_index.md`](https://github.com/digitaldemocracy2030/dd2030-wiki/blob/main/archive_index.md) と [`scripts/search-archive.py`](https://github.com/digitaldemocracy2030/dd2030-wiki/blob/main/scripts/search-archive.py) で既に動いている。

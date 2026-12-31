@@ -16,7 +16,7 @@ sources:
   - https://github.com/digitaldemocracy2030/slack-logs/pull/10
   - nishio/oss_weekly_reporter の GitHub Actions 実行履歴（2026-10-22 確認）
 created: 2026-05-11
-updated: 2026-12-24
+updated: 2026-12-31
 ---
 
 # OSS Weekly Reporter
@@ -44,7 +44,7 @@ dd2030 wiki の初年度まとめ作成時には、これが**[[初年度まと�
 
 | 領域 | 現在の置き場所 | 読み方 |
 |---|---|---|
-| Slack チャットログ本体 | `digitaldemocracy2030/slack-logs` | `raw/` は月次保全、`mirror/` は直近14日 |
+| Slack チャットログ本体 | `digitaldemocracy2030/slack-logs` | `raw/` は月次保全、`mirror/` は直近75日（2026-08-21 に14日から拡大） |
 | 週次AI要約 | `nishio/oss_weekly_reporter` data ブランチ | `ai_reports/slack.md` を週次インデックスとして読む |
 | GitHub Issues/PR 週次データ | `nishio/oss_weekly_reporter` data ブランチ | `ai_reports/<repo>.md` → `markdown/github/` → `raw/github/` の順に読む |
 | dd2030.org/history 更新 | `digitaldemocracy2030/website` | 週次PR生成フローは別途 website 側の運用課題 |
@@ -130,7 +130,7 @@ dd2030 Slack ──→ oss_weekly_reporter ──→ aiレポート/Markdown/生
 
 ## 運用状況（2026-06-04時点）
 
-この節は、2026-06-04時点の調査ログ。現在状態は冒頭の「現在の位置づけ（2026-06-30）」と「website history 更新の現状（2026-06-30）」を優先する。
+この節は、2026-06-04時点の調査ログ。現在状態は冒頭の「更新停止（2026-10-22）」を優先する。
 
 **パイプラインは今も `nishio/oss_weekly_reporter` で毎週水曜JST 12:00に自動実行されている**（当時は2026-06-03週まで `data` ブランチ更新を確認）。dd2030 組織への完全移管は**未完了**。
 
@@ -191,9 +191,9 @@ nishio/oss_weekly_reporter の data ブランチを checkout
 
 | Week | 期間 | merge日 | 担当 |
 |---|---|---|---|
-| Week47 | 2026-02-11週 | 2026-03-13 | shingo-ohki / shota_ono |
-| Week48 | 2026-03-18週 | 2026-03-26 | 同上 |
-| Week49 | 2026-03-25週 | 2026-04-01 | 同上 |
+| Week47 | 2026-03-11週 | 2026-03-13 | shingo-ohki / shota_ono |
+| Week48 | 2026-03-25週 | 2026-03-26 | 同上 |
+| Week49 | 2026-04-01週 | 2026-04-01 | 同上 |
 | Week50 | 2026-04-15週 | 2026-04-17 | 同上 |
 | Week51〜 | 2026-04-22週〜 | **未merge** | — |
 
@@ -247,7 +247,7 @@ digitaldemocracy2030/slack-logs ←空（0コミット、placeholder）
 
 ## 状況確認 — 2026-06-09時点
 
-この節は、2026-06-09 時点の再点検ログ。現在状態は冒頭の「現在の位置づけ（2026-06-30）」を優先する。
+この節は、2026-06-09 時点の再点検ログ。現在状態は冒頭の「更新停止（2026-10-22）」を優先する。
 
 2026-06-04 のスナップショットから5日後の再点検では、まだ実装面の進展は確認できなかった。
 
@@ -330,7 +330,7 @@ Issue [#177](https://github.com/digitaldemocracy2030/website/issues/177) で kub
 
 - ~~CC-BY ライセンスでの公開化（nishio 2026-05-13 提案の実行）~~ → **2026-06-10 確定**（slack-logs リポにデュアルライセンス: データ CC BY 4.0 / コード MIT）
 - 公式サイト（dd2030.org）から slack-logs リポへのリンク貼り
-- 過去ログ（nishio/oss_weekly_reporter の `data` ブランチ 67週分 117MB）の CC BY 4.0 での再公開経路
+- 過去ログ（nishio/oss_weekly_reporter の `data` ブランチ 67週分 117MB）の CC BY 4.0 での再公開経路（Slack 本文は 2026-08-24 と 2026-10-23 に slack-logs の `raw/` へ埋め戻し済み。残るのは週次AI要約と GitHub Issues/PR の分）
 - 週次AIレポート生成・website history 更新を、どこまで `slack-logs` ベースに移すかの判断
 
 （bot token の所有移管は当面 nishio 個人 token を流用する方針で対応不要、と整理）

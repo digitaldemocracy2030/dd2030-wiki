@@ -9,7 +9,7 @@ sources:
   - raw/history/week26_20250910/polimoney.md
   - digitaldemocracy2030/slack-logs/mirror/slack/C08FL5L6GSH.jsonl.gz
 created: 2026-04-18
-updated: 2026-10-30
+updated: 2026-12-31
 ---
 
 # Polimoney
@@ -85,7 +85,7 @@ updated: 2026-10-30
 | DB | Supabase Cloud（PostgreSQL + RLS） |
 | 認証 | Supabase Auth ※Auth0から変更（2026年1月） |
 | インフラ | Azure Container Apps（API: `api.polimoney.dd2030.org`、2026年5月〜） |
-| 会計ソフト | Flutter（Windowsデスクトップアプリ） |
+| 会計ソフト | SaaS（Supabase Cloud + Deno Deploy）※当初は Flutter の Windowsデスクトップアプリとして試作 |
 | リポジトリ | `polimoney`（フロント）+ `polimoney_hub`（バックエンド統合）+ `polimoney_ledger`（会計） |
 
 ## チームメンバー

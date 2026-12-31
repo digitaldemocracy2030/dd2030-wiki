@@ -6,7 +6,7 @@ sources:
   - digitaldemocracy2030/slack-logs/README.md
   - digitaldemocracy2030/slack-logs/mirror/sync.json
 created: 2026-06-30
-updated: 2026-11-03
+updated: 2026-12-31
 ---
 
 # Slackログアーカイブ
@@ -87,7 +87,7 @@ python3 scripts/search-archive.py --list-channels
 - [[sources/index|ソースカタログ]] — Wikiで参照している根拠ソースの入口
 - [[sources/weekly-history-reports|週次Historyレポート]] — dd2030.org History 用に加工された週次レポート群
 - [[sources/history-week33-20251029|週次History week33（2025-10-29）]] — 週次まとめを個別ソース化し、必要に応じてSlack canonicalで再確認する例
-- [[events/2025-11-28-welcome-meet-3|ウェルカムミート#3]] — 2025年10月canonicalに本文がないため、補助アーカイブの週次rawログで告知本文を確認した例
+- [[events/2025-11-28-welcome-meet-3|ウェルカムミート#3]] — 2025年10月canonicalに本文がなかった時期（2026-08-24 の埋め戻し前）に、補助アーカイブの週次rawログで告知本文を確認した例
 - [[sources/history-week43-20260114|週次History week43（2026-01-14）]] — Coreloop・Polimoneyの週次まとめを個別ソース化した例
 - [[sources/history-week50-20260415|週次History week50（2026-04-15）]] — raw/history終端週と、以後はslack-logsへ移る境界を確認する例
 - [[初年度まとめ]] — `oss_weekly_reporter` 由来の初年度整理を、現在のSlack canonicalで再確認する対象
